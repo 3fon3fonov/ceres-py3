@@ -1,0 +1,15 @@
+# Python 3.14 numerical stack; independently validated from the Python 3.11 pins.
+numpy>=2.3.4,<2.4
+scipy>=1.16.3,<1.17
+astropy>=7.2,<8
+matplotlib>=3.10.7,<3.11
+ephem>=4.2,<5
+pycurl>=7.45,<8
+PyAstronomy>=0.25,<0.26
+statsmodels>=0.14,<0.16
+setuptools>=80
+meson>=1.3
+ninja>=1.11
+swig>=4.4
+emcee>=3.1,<4
+corner>=2.2,<3

@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+"${PYTHON:-python3}" -m numpy.f2py -c --backend meson --f77flags="-ffixed-line-length-none" CCF.pyf CCF.f

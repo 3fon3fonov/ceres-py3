@@ -1,0 +1,9 @@
+{
+  "numpy_wheel_version": "1.16.6",
+  "platform": "manylinux1_x86_64",
+  "library": "libopenblasp-r0-34a18dc3.3.7.so",
+  "sha256": {
+    "libgfortran-ed201abd.so.3.0.0": "fb0abd03d6ba88f25f8288ec87d162e2f8fa06bfc4c14aabed6e4f7388223988",
+    "libopenblasp-r0-34a18dc3.3.7.so": "c87ba172162494707d76f067332c3c0c3908bd1dc0a4a204fcb3da786925670e"
+  }
+}
