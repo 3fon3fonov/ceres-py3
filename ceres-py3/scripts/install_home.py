@@ -42,8 +42,13 @@ def main():
         shutil.copytree(numerics, target / 'utils/legacy_numerics', dirs_exist_ok=True)
     for name in ('ceres_compat.py', 'ceres_legacy_numerics.py', 'install.py', 'requirements.txt',
                  'requirements-tested.txt', 'requirements-py314.txt',
-                 'requirements-tested-py314.txt', 'README.md', 'License.md'):
+                 'requirements-tested-py314.txt'):
         shutil.copy2(source / name, target / name)
+    for name in ('README.md', 'License.md'):
+        document = source / name
+        if not document.is_file():
+            document = source.parent / name
+        shutil.copy2(document, target / name)
     shutil.copy2(source / 'scripts/reduce_data_py3.py', target / 'reduce_data_py3.py')
     env = os.environ.copy()
     if args.no_venv:
